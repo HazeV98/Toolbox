@@ -1,18 +1,172 @@
 [
     {
-        "id": "app_1788052311438",
-        "name": "Strumenti",
-        "type": "module",
-        "target": "sensors",
-        "iconType": "fontawesome",
-        "iconValue": "fas fa-regular fa-wrench"
+        "id": "calendario",
+        "label": "Calendario",
+        "icon": "fa-solid fa-calendar-days",
+        "defaultColor": "#0066cc",
+        "conditions": [
+            "tutti"
+        ],
+        "excludeConditions": [],
+        "isModule": true,
+        "moduleId": "calendario",
+        "moduleName": "calendario",
+        "splitModule": false
     },
     {
-        "id": "app_1788075270789",
-        "name": "Diario emicrania",
-        "type": "module",
-        "target": "migraine",
-        "iconType": "fontawesome",
-        "iconValue": "fas fa-brain"
+        "id": "liste",
+        "label": "Liste",
+        "icon": "fa-solid fa-list-check",
+        "defaultColor": "#28a745",
+        "conditions": [
+            "tutti"
+        ],
+        "excludeConditions": [],
+        "isModule": true,
+        "moduleId": "liste",
+        "moduleName": "liste",
+        "splitModule": false
+    },
+    {
+        "id": "orari",
+        "label": "Orari Actv",
+        "icon": "fa-solid fa-ship",
+        "defaultColor": "#0066cc",
+        "conditions": [
+            "tutti"
+        ],
+        "excludeConditions": [],
+        "isModule": true,
+        "moduleId": "orari",
+        "moduleName": "orari",
+        "splitModule": false
+    },
+    {
+        "id": "password",
+        "label": "Password",
+        "icon": "fa-solid fa-key",
+        "defaultColor": "#fd7e14",
+        "conditions": [
+            "tutti"
+        ],
+        "excludeConditions": [],
+        "isModule": true,
+        "moduleId": "password",
+        "moduleName": "password",
+        "splitModule": false
+    },
+    {
+        "id": "note",
+        "label": "Note segrete",
+        "icon": "fa-solid fa-note-sticky",
+        "defaultColor": "#6f42c1",
+        "conditions": [
+            "tutti"
+        ],
+        "excludeConditions": [],
+        "isModule": true,
+        "moduleId": "note",
+        "moduleName": "note",
+        "splitModule": false
+    },
+    {
+        "id": "contatti",
+        "label": "Numeri utili",
+        "icon": "fa-solid fa-phone",
+        "defaultColor": "#e83e8c",
+        "conditions": [
+            "tutti"
+        ],
+        "excludeConditions": [],
+        "isModule": true,
+        "moduleId": "contatti",
+        "moduleName": "contatti",
+        "splitModule": false
+    },
+    {
+        "id": "link",
+        "label": "Siti utili",
+        "icon": "fa-solid fa-link",
+        "defaultColor": "#28a745",
+        "conditions": [
+            "tutti"
+        ],
+        "excludeConditions": [],
+        "isModule": true,
+        "moduleId": "link",
+        "moduleName": "link",
+        "splitModule": false
+    },
+    {
+        "id": "migraine",
+        "label": "Emicrania",
+        "icon": "fa-solid fa-head-side-virus",
+        "defaultColor": "#6f42c1",
+        "conditions": [
+            "tutti"
+        ],
+        "excludeConditions": [],
+        "isModule": true,
+        "moduleId": "migraine",
+        "moduleName": "migraine",
+        "splitModule": false
+    },
+    {
+        "id": "meteo",
+        "label": "Meteo Laguna",
+        "icon": "fa-solid fa-cloud-sun-rain",
+        "defaultColor": "#0066cc",
+        "conditions": [
+            "tutti"
+        ],
+        "excludeConditions": [],
+        "isModule": true,
+        "moduleId": "meteo",
+        "moduleName": "meteo",
+        "splitModule": false
+    },
+    {
+        "id": "strumenti",
+        "label": "Strumenti",
+        "icon": "fa-solid fa-screwdriver-wrench",
+        "defaultColor": "#fd7e14",
+        "conditions": [
+            "tutti"
+        ],
+        "excludeConditions": [],
+        "isModule": true,
+        "moduleId": "strumenti",
+        "moduleName": "strumenti",
+        "splitModule": false
+    },
+    {
+        "id": "accessi",
+        "label": "Gestione accessi",
+        "icon": "fa-solid fa-users-gear",
+        "defaultColor": "#dc3545",
+        "conditions": [
+            "admin"
+        ],
+        "excludeConditions": [],
+        "isModule": true,
+        "moduleId": "accessi",
+        "moduleName": "accessi",
+        "splitModule": false,
+        "folder": "Admin"
+    },
+    {
+        "id": "admin",
+        "label": "Admin",
+        "icon": "fa-solid fa-shield-halved",
+        "defaultColor": "#dc3545",
+        "conditions": [
+            "admin"
+        ],
+        "excludeConditions": [],
+        "isModule": true,
+        "moduleId": "admin",
+        "moduleName": "admin",
+        "splitModule": false,
+        "folder": "Admin"
     }
 ]
